@@ -9,13 +9,13 @@ This document separates completed delivery from owner-review items, deferred mai
 ## December 9 implementation and release status
 
 - [PR #37](https://github.com/JMG3000/JMG3000.github.io/pull/37) **merged to protected `dev`** after required CI success; adds the navigation test and archived November tracking updates. Not yet released to `main`.
-- [PR #25](https://github.com/JMG3000/JMG3000.github.io/pull/25) is **superseded**, but still open pending owner closure review. Its old November 13 tracker should not overwrite the newer issue crosswalk.
-- [PR #38](https://github.com/JMG3000/JMG3000.github.io/pull/38) implements the Contact Me disclosure on a new branch for owner review. It is **not on `dev` or production**.
-- The proposed disclosure offers icon-labeled Gmail, GitHub and LinkedIn links in new tabs, removes duplicate Connect below About Me, and retains footer links. It emits browser-only `portfolio:contact-click` events without a collection endpoint.
+- [PR #25](https://github.com/JMG3000/JMG3000.github.io/pull/25) was **closed unmerged as superseded** after crosswalk retention was confirmed. Its old November 13 tracker should not overwrite the newer issue crosswalk.
+- [PR #38](https://github.com/JMG3000/JMG3000.github.io/pull/38) passed required CI after the isolated [PR #41](https://github.com/JMG3000/JMG3000.github.io/pull/41) security fix and **merged into `dev`**. It is not yet released on production `main`.
+- The `dev` disclosure offers icon-labeled Gmail, GitHub and LinkedIn links in new tabs, removes duplicate Connect below About Me, and retains footer links. It emits browser-only `portfolio:contact-click` events without a collection endpoint.
 - **Persistent click reporting is not implemented.** A storage/provider, event schema, retention, access and consent/privacy decision is still required. Do not claim the client event hook is a site-wide analytics system.
 - [Draft release PR #39](https://github.com/JMG3000/JMG3000.github.io/pull/39) is open from `dev` to `main` for a **separate owner review**. Until new work is merged and the final PR check passes, it should not be treated as deployable.
-- [Issue #36](https://github.com/JMG3000/JMG3000.github.io/issues/36): recent SonarCloud PR checks succeeded, CircleCI continues to report missing configuration and is non-required, and the seven moderate advisories are from the earlier release snapshot. No CI provider or dependency upgrades authorized by this note.
-- Architecture Issues #8–17 and original implementation Issues #27/#29 remain open for owner-directed closure review; neither this documentation change nor successful CI automatically closes them.
+- [Issue #36](https://github.com/JMG3000/JMG3000.github.io/issues/36): patch for critical transitive `cross-spawn` finding was merged to `dev` in PR #41; current audit still reports seven moderate advisories. SonarCloud succeeded on recent PRs and CircleCI remains non-required/misconfigured. No CI provider changes were authorized.
+- Two-pass issue evidence closed completed #8, #9, #11, #12, #16, #17 and #27. Issues #10, #13, #14, #15 and #29 remain open for unmet or unverified acceptance criteria; no blanket closure.
 
 ## Production baseline and confirmed facts
 
@@ -61,9 +61,9 @@ The following are implementation observations from the current production source
 | #16 — Active vs. legacy structure | README identifies the active Next.js app and preserved `prior_site_architecture/`; the former `next-site/` path is absent from the current tree. | Review and close if accepted. |
 | #17 — README source of truth | README describes the current stack, routes, commands, content source, and deployment controls. | Review and close if accepted. |
 
-## Contact Me disclosure — implementation in review; durable analytics deferred
+## Contact Me disclosure — merged to `dev`; durable analytics and production release pending
 
-**Owner-requested behavior — implemented in proposed PR #38 for review, not yet merged.** Persistent cross-user click tracking remains explicitly deferred until a collection and privacy design is approved.
+**Owner-requested behavior — implemented and merged into `dev` in PR #38; not yet published to production `main`.** Persistent cross-user click tracking remains explicitly deferred until a collection and privacy design is approved.
 
 Current behavior:
 - Contact Me navigates directly through a `mailto:` link.
