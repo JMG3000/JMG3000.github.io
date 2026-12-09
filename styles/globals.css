@@ -53,3 +53,77 @@ body {
 .research-content th,
 .research-content td { border: 1px solid var(--chakra-colors-border); padding: 0.65rem 0.75rem; text-align: left; vertical-align: top; }
 .research-content th { background: var(--chakra-colors-bg-muted); font-weight: 700; }
+
+
+/* Accessible, initially collapsed Contact Me disclosure. */
+.contact-disclosure {
+  position: relative;
+}
+
+.contact-disclosure > summary {
+  align-items: center;
+  background: transparent;
+  border: 1px solid var(--chakra-colors-border);
+  border-radius: 0.5rem;
+  color: var(--chakra-colors-fg);
+  cursor: pointer;
+  display: inline-flex;
+  font-size: 1rem;
+  font-weight: 600;
+  justify-content: center;
+  line-height: 1.4;
+  list-style: none;
+  min-height: 3rem;
+  padding: 0.65rem 1rem;
+}
+
+.contact-disclosure > summary::-webkit-details-marker {
+  display: none;
+}
+
+.contact-disclosure > summary:hover,
+.contact-disclosure[open] > summary {
+  background: var(--chakra-colors-bg-muted);
+}
+
+.contact-disclosure > summary:focus-visible,
+.contact-option:focus-visible {
+  outline: 3px solid var(--chakra-colors-blue-500);
+  outline-offset: 3px;
+}
+
+.contact-popover {
+  background: var(--chakra-colors-bg-panel);
+  border: 1px solid var(--chakra-colors-border);
+  border-radius: 0.75rem;
+  box-shadow: 0 12px 32px rgb(0 0 0 / 16%);
+  color: var(--chakra-colors-fg);
+  inset-inline-start: 0;
+  padding: 1rem;
+  position: absolute;
+  top: calc(100% + 0.65rem);
+  width: min(20rem, calc(100vw - 3rem));
+  z-index: 30;
+}
+
+.contact-option {
+  align-items: center;
+  border-radius: 0.5rem;
+  color: var(--chakra-colors-blue-600);
+  display: inline-flex;
+  font-weight: 600;
+  gap: 0.75rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.75rem;
+  text-decoration: none;
+}
+
+.contact-option:hover {
+  background: var(--chakra-colors-bg-muted);
+  text-decoration: underline;
+}
+
+.contact-option svg {
+  height: 1.15rem;
+  width: 1.15rem;
+}
