@@ -1,14 +1,40 @@
 # Portfolio Issue and Delivery Tracker
 
-**Last reviewed:** 2026-11-19  
+**Last reconciled:** 2026-12-09  
 **Repository:** [JMG3000/JMG3000.github.io](https://github.com/JMG3000/JMG3000.github.io)  
 **Production site:** [https://jmg3000.github.io/](https://jmg3000.github.io/)  
 **GitHub Project:** [My portfolio — Project #2](https://github.com/users/JMG3000/projects/2)  
 **Jira site:** [jakeinc.atlassian.net](https://jakeinc.atlassian.net)
 
-This is a dated status snapshot. GitHub issue state is authoritative for issue open/closed state. Project #2 custom-field values are not reproduced unless verified. Legacy Jira PIMP identifiers are retained only as a historical crosswalk.
+This document contains a current dated reconciliation followed by the preserved November 19 snapshot. GitHub issues remain authoritative for open/closed state; Project #2 custom fields are not inferred. Legacy Jira PIMP IDs are historical crosswalks only.
 
-## Current snapshot
+## Live reconciliation — December 9, 2026
+
+**Scope:** `JMG3000/JMG3000.github.io`, protected `dev` and `main`; GitHub issues/PRs, Actions and linked Jira mirrors. This is a dated evidence report, not an automated field synchronization.
+
+| Item | Verified December status | Decision / next step |
+| --- | --- | --- |
+| [PR #37](https://github.com/JMG3000/JMG3000.github.io/pull/37) | **Merged to `dev`** on December 9 as `e81d12d11baa0c1b78c98a8cc296df955ea72294`; required CI passed. | Closed/merged; release not yet on `main`. |
+| [PR #25](https://github.com/JMG3000/JMG3000.github.io/pull/25) | **Open**, original November 13 tracking patch superseded by merged #37. | Owner reviews closure as superseded; do **not** merge the old tracker over current evidence. |
+| [PR #38](https://github.com/JMG3000/JMG3000.github.io/pull/38) / [Issue #35](https://github.com/JMG3000/JMG3000.github.io/issues/35) | Contact Me redesign on separate feature branch, **in review**, not yet merged. | Owner checks interface and Gmail new-tab behavior; persistent analytics remains separately unimplemented. |
+| [PR #39](https://github.com/JMG3000/JMG3000.github.io/pull/39) | **Draft release PR** from `dev` to `main`, initially staging PR #37's documentation/tests-only changes. | Re-review exact diff after other approved PRs; requires separate owner authorization before `main` merge or Pages deploy. |
+| [Issue #14](https://github.com/JMG3000/JMG3000.github.io/issues/14) | Layout navigation/footer regression coverage merged in PR #37. | Owner reviews remaining acceptance criteria and closure. |
+| [Issues #8–17](https://github.com/JMG3000/JMG3000.github.io/issues) | Older issues still open; code-evidence comments support closure review for several, with manual verification outstanding for #13. | Owner explicitly decides closures; no bulk status rewrite. |
+| [Issues #27](https://github.com/JMG3000/JMG3000.github.io/issues/27) and [#29](https://github.com/JMG3000/JMG3000.github.io/issues/29) | Original Research and CI/CD production scopes delivered on November 17. | Open for owner closure review, not new implementation. |
+| [Issue #36](https://github.com/JMG3000/JMG3000.github.io/issues/36) | Seven moderate npm advisories were last reported at production release; SonarCloud succeeded on recent PRs; non-required CircleCI still reports missing configuration. | Review dependency exposure; decide whether CircleCI should be disconnected or intentionally configured; verify Project #2 custom field values. |
+| [JMGDEV-11](https://jakeinc.atlassian.net/browse/JMGDEV-11) / [JMGDEV-12](https://jakeinc.atlassian.net/browse/JMGDEV-12) | Jira mirrors of GitHub #27 / #29; December release facts tracked in GitHub and prior Jira notes. | Keep distinct from deferred #35/#36 and do not infer Done from a PR merge. |
+
+**Counts from GitHub on December 9:** 22 issues (17 open, 5 closed; PRs excluded); production `main` is still `883e5e5dc461e710658f13fa9ec24be492a6c93e`. The live GitHub Issues and Project views govern status changes.
+
+**Website:** Owner verified `/research` renders; no independent complete mobile/device/browser route audit was performed in this session. Public UX observations and the Contact Me specification are maintained in [the follow-up backlog](website-follow-up-backlog.md).
+
+**Workflow:** Every implementation uses a feature/docs branch and owner-reviewed PR into `dev`. Production is staged through a separate reviewed `dev` → `main` PR. Do not merge draft release #39 or claim current feature work is published.
+
+---
+
+
+
+## Historical snapshot — 2026-11-19
 
 - **22 GitHub issues total:** 17 open, 5 closed (pull requests excluded).
 - **Open pull requests:** PR #25 at the time of review.
@@ -17,7 +43,7 @@ This is a dated status snapshot. GitHub issue state is authoritative for issue o
 - **Research:** the owner confirmed that [`/research`](https://jmg3000.github.io/research) renders. Individual detail routes have not each been separately confirmed.
 - **Issue closure:** no open issue was closed during this review. Closure decisions remain with the owner.
 
-## Active GitHub issues
+## Historical November GitHub issue assessments
 
 | Issue | Current assessment | Next disposition |
 |---|---|---|
@@ -41,7 +67,7 @@ This is a dated status snapshot. GitHub issue state is authoritative for issue o
 
 Closed GitHub issues at this snapshot: #2, #4, #5, #6, and #7.
 
-## Pull request status
+## Historical November pull request status
 
 | PR | State | Assessment |
 |---|---|---|
@@ -51,7 +77,7 @@ Closed GitHub issues at this snapshot: #2, #4, #5, #6, and #7.
 | [#30](https://github.com/JMG3000/JMG3000.github.io/pull/30) | Merged | CI contract tests and delivery documentation integrated into `dev`. |
 | [#34](https://github.com/JMG3000/JMG3000.github.io/pull/34) | Merged | Owner-authorized `dev` to `main` release; production deployment succeeded. |
 
-## Jira tracking
+## Historical November Jira tracking
 
 | Jira issue | Current Jira status | GitHub relationship | Assessment |
 |---|---|---|---|
